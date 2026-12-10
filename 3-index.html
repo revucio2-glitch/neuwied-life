@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><title>NEUWIED LIFE - Prototyp Phase 1</title>
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>html,body{color:#fff;background:#111;height:100%;margin:0;font-family:system-ui,sans-serif;overflow:hidden}canvas{display:block}#hud{white-space:pre;background:#0008;border-radius:4px;padding:6px 8px;font:12px monospace;position:fixed;top:8px;left:8px}#help{text-align:center;background:#000a;border-radius:6px;padding:8px 14px;font-size:14px;position:fixed;bottom:12px;left:50%;transform:translate(-50%)}#credits{opacity:.6;font-size:10px;position:fixed;bottom:4px;right:8px}</style>  <script>window.__MODEL_PACK="./3-models.zip"</script>
+  <script type="module" crossorigin src="./3-index-Ccxi2QGH.js"></script>
+</head><body>
+<div id="hud"></div>
+<div id="status" style="position:fixed;top:12px;right:12px;background:#000a;padding:6px 12px;border-radius:6px;font:bold 16px monospace;white-space:pre;text-align:right;display:none"></div>
+<div id="mission" style="position:fixed;top:58px;right:12px;max-width:380px;background:#000b;padding:8px 12px;border-radius:6px;font:bold 14px monospace;white-space:pre-wrap;text-align:right;display:none"></div>
+<div id="prompt2" style="position:fixed;bottom:150px;left:50%;transform:translateX(-50%);background:#000a;padding:6px 12px;border-radius:6px;font-size:14px;white-space:pre;text-align:center;display:none;max-width:70vw"></div>
+<div id="prompt" style="position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:#000a;padding:6px 12px;border-radius:6px;font-size:14px;display:none"></div>
+<div id="drive" style="position:fixed;bottom:12px;right:12px;background:#000a;padding:8px 12px;border-radius:6px;font:bold 18px monospace;white-space:pre;text-align:right;display:none"></div>
+<div id="help">Klicken zum Starten. WASD laufen, Shift sprinten, Leertaste springen, Maus Kamera, E Auto ein/aus, F Mission/Aktion/Reden, X Mission abbrechen, N Karte, B Autohaus, R Reparatur, F5 Speichern, F9 Laden, M Ton, F6 Wetter, 1-5 Orte (Luisenplatz, Marktplatz, Bahnhof, Rheinufer, Tankstelle), Esc Pause, F3 Debug</div>
+<div id="credits">NEUWIED LIFE Prototyp (Phase 8) | Three.js, Rapier | Modelle: Kenney Car Kit, Quaternius (CC0) | Karte: Daten von OpenStreetMap-Mitwirkenden (ODbL)</div>
+<canvas id="minimap" style="position:fixed;left:12px;bottom:12px;border-radius:50%;border:2px solid #0009;background:#101722cc;display:none"></canvas>
+</body></html>
